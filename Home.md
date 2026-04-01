@@ -16,9 +16,7 @@ Neu hier? Starten Sie hier:
 
 ## Alle Aktionen
 
-Dokumentation aller Aktionen
-
-- **[Aktionen](https://github.com/P00kil/Shortcutspy/blob/main/wiki/Aktionen.md)**
+- **[Aktionen](https://github.com/P00kil/Shortcutspy/blob/main/wiki/Aktionen.md)** - Dokumentation aller Aktionen
 
 ## Referenz & Hilfe
 
