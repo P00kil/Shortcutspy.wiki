@@ -14,6 +14,12 @@ Neu hier? Starten Sie hier:
 2. **[Getting Started](Getting-Started)** — Dein erstes Shortcut-Programm in 5 Minuten
 3. **[Core Concepts](Core-Concepts)** — Verstehe die Grundideen hinter ShortcutsPy
 
+## Alle Aktionen
+
+Dokumentation aller Aktionen
+
+- **[Aktionen](https://github.com/P00kil/Shortcutspy/blob/main/wiki/Aktionen.md)
+
 ## Referenz & Hilfe
 
 - **[FAQ](FAQ)** — Haeufig gestellte Fragen
